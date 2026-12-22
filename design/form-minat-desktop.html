@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Minat — Portal PMB Politeknik Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c9cd48ad34068987===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00173B',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0F2C59',
+        'on-primary-container': '#D8E2FF',
+        'secondary': '#3755C3',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#DDE1FF',
+        'on-secondary-container': '#001453',
+        'accent': '#F59E0B',
+        'on-accent': '#0B1C30',
+        'accent-container': '#FFEEDE',
+        'on-accent-container': '#2A1700',
+        'background': '#F8F9FF',
+        'on-background': '#0B1C30',
+        'surface': '#F8F9FF',
+        'surface-dim': '#CBDBF5',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF4FF',
+        'surface-container': '#E5EEFF',
+        'surface-container-high': '#DCE9FF',
+        'surface-container-highest': '#D3E4FE',
+        'on-surface': '#0B1C30',
+        'surface-variant': '#E0E2EC',
+        'on-surface-variant': '#44474F',
+        'outline': '#747780',
+        'outline-variant': '#C4C6D0',
+        'inverse-surface': '#213145',
+        'inverse-on-surface': '#EAF1FF',
+        'success': '#006D30',
+        'on-success': '#FFFFFF',
+        'success-container': '#C5FFCA',
+        'on-success-container': '#00210A',
+        'warning': '#9B4500',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDBCA',
+        'on-warning-container': '#331200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Open Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-30 bg-primary-container text-on-primary border-b border-primary">
+      <div class="max-w-[1240px] mx-auto px-6 py-4 flex items-center justify-between gap-6">
+        <a href="#" class="flex items-center gap-3 shrink-0">
+          <span class="w-10 h-10 rounded bg-accent text-on-accent flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]">school</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Politeknik Nusantara</span>
+            <span class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm">Portal Penerimaan Mahasiswa Baru</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-7">
+          <a href="#" class="font-label text-label-lg text-on-primary hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Beranda</a>
+          <a href="#" class="font-label text-label-lg text-on-primary hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Jalur Seleksi</a>
+          <a href="#" class="font-label text-label-lg text-on-primary hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Berita</a>
+          <a href="#" class="font-label text-label-lg text-on-primary hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Program Studi</a>
+          <a href="#" class="font-label text-label-lg text-on-primary hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Fasilitas</a>
+        </nav>
+
+        <div class="hidden sm:flex items-center gap-3 shrink-0">
+          <a href="#" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded border border-on-primary-container text-on-primary font-label text-label-lg hover:bg-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-lg">Login Admin</span>
+          </a>
+          <a href="#" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-accent text-on-accent font-label text-label-lg">
+            <span data-design-text-token="label-lg">Daftar Minat</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-12">
+      <div class="max-w-[1240px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- Info Column -->
+        <div class="lg:col-span-4 flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Formulir Minat Calon Mahasiswa</h1>
+            <p class="font-body text-body-lg text-on-surface-variant" data-design-text-token="body-lg">
+              Daftarkan minatmu terlebih dahulu agar tim admisi kami dapat mengirimkan panduan lengkap, pengingat jadwal, dan informasi beasiswa sesuai jalur pilihanmu.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-4">
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Manfaat Mengisi Form Minat</h2>
+            <ul class="flex flex-col gap-3">
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-secondary shrink-0 mt-0.5" aria-hidden="true">notifications_active</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Notifikasi pembukaan dan batas akhir jalur seleksi via WhatsApp/Email.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-secondary shrink-0 mt-0.5" aria-hidden="true">support_agent</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Konsultasi pemilihan program studi bersama konselor admisi kampus.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Form Card -->
+        <div class="lg:col-span-8 p-8 rounded-md bg-surface-container-lowest border border-outline-variant">
+          <form class="flex flex-col gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Nama Lengkap</span>
+                <input type="text" placeholder="Contoh: Nadia Putri Pratama" class="w-full px-3.5 py-2.5 rounded border border-outline bg-surface-container-lowest text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-primary-container focus:ring-2 focus:ring-secondary-container">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Asal Sekolah (SMA/SMK/MA)</span>
+                <input type="text" placeholder="Contoh: SMKN 1 Kota Nusantara" class="w-full px-3.5 py-2.5 rounded border border-outline bg-surface-container-lowest text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-primary-container focus:ring-2 focus:ring-secondary-container">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Alamat Email</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">mail</span>
+                  <input type="email" placeholder="nadia@email.com" inputmode="email" class="w-full pl-10 pr-3.5 py-2.5 rounded border border-outline bg-surface-container-lowest text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-primary-container focus:ring-2 focus:ring-secondary-container">
+                </div>
+              </label>
+
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Nomor WhatsApp</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">call</span>
+                  <input type="tel" placeholder="0812-3456-7890" inputmode="tel" class="w-full pl-10 pr-3.5 py-2.5 rounded border border-outline bg-surface-container-lowest text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-primary-container focus:ring-2 focus:ring-secondary-container">
+                </div>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Jalur Seleksi yang Diminati</span>
+                <select class="w-full px-3.5 py-2.5 rounded border border-outline bg-surface-container-lowest text-on-surface font-body text-body-md focus:border-primary-container focus:ring-2 focus:ring-secondary-container">
+                  <option>SNBP Vokasi (Prestasi Rapor)</option>
+                  <option>SNBT UTBK Vokasi</option>
+                  <option>Beasiswa KIP-Kuliah &amp; Industri</option>
+                  <option>Seleksi Mandiri Gelombang 2</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Program Studi Pilihan</span>
+                <select class="w-full px-3.5 py-2.5 rounded border border-outline bg-surface-container-lowest text-on-surface font-body text-body-md focus:border-primary-container focus:ring-2 focus:ring-secondary-container">
+                  <option>D4 Teknik Informatika</option>
+                  <option>D4 Teknik Mekatronika</option>
+                  <option>D3 Akuntansi Bisnis Digital</option>
+                  <option>D4 Desain Media Interaktif</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Pertanyaan atau Catatan (Opsional)</span>
+              <textarea rows="3" placeholder="Tuliskan pertanyaan seputar beasiswa, asrama, atau syarat berkas..." class="w-full px-3.5 py-2.5 rounded border border-outline bg-surface-container-lowest text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-primary-container focus:ring-2 focus:ring-secondary-container"></textarea>
+            </label>
+
+            <div class="pt-2 flex flex-wrap items-center justify-end gap-4">
+              <button type="button" class="px-5 py-3 rounded border border-outline text-primary-container font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change" data-design-text-token="label-lg">Batal</button>
+              <button data-component-id="button-accent" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-accent text-on-accent font-label text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+                <span data-design-text-token="label-lg">Kirim Formulir Minat</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-on-primary">
+      <div class="max-w-[1240px] mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-8 border-b border-primary-container">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded bg-accent text-on-accent flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]">school</span>
+            </span>
+            <span class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Politeknik Nusantara</span>
+          </div>
+          <p class="font-body text-body-md text-on-primary-container max-w-prose" data-design-text-token="body-md">
+            Jl. Pendidikan Vokasi No. 88, Kota Nusantara, Indonesia.
+          </p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-2.5">
+          <h4 class="font-label text-label-lg text-accent mb-1" data-design-text-token="label-lg">Navigasi Portal</h4>
+          <a href="#" class="font-body text-body-md text-on-primary-container hover:text-on-primary" data-design-text-token="body-md">Daftar Jalur Seleksi</a>
+          <a href="#" class="font-body text-body-md text-on-primary-container hover:text-on-primary" data-design-text-token="body-md">Formulir Minat</a>
+          <a href="#" class="font-body text-body-md text-on-primary-container hover:text-on-primary" data-design-text-token="body-md">Berita &amp; Pengumuman</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-2.5">
+          <h4 class="font-label text-label-lg text-accent mb-1" data-design-text-token="label-lg">Layanan Admisi</h4>
+          <p class="font-body text-body-md text-on-primary-container flex items-center gap-2" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>(021) 5088-2026
+          </p>
+          <p class="font-body text-body-md text-on-primary-container flex items-center gap-2" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>admisi@polinus.ac.id
+          </p>
+        </div>
+      </div>
+      <div class="max-w-[1240px] mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-2 text-on-primary-container">
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">© 2026 Politeknik Nusantara. Hak Cipta Dilindungi.</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Portal Resmi Penerimaan Mahasiswa Baru</span>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

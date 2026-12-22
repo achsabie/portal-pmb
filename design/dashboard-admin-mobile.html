@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin (Mobile) — Portal PMB Politeknik Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c9cd48ad34068987===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00173B',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0F2C59',
+        'on-primary-container': '#D8E2FF',
+        'secondary': '#3755C3',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#DDE1FF',
+        'on-secondary-container': '#001453',
+        'accent': '#F59E0B',
+        'on-accent': '#0B1C30',
+        'accent-container': '#FFEEDE',
+        'on-accent-container': '#2A1700',
+        'background': '#F8F9FF',
+        'on-background': '#0B1C30',
+        'surface': '#F8F9FF',
+        'surface-dim': '#CBDBF5',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF4FF',
+        'surface-container': '#E5EEFF',
+        'surface-container-high': '#DCE9FF',
+        'surface-container-highest': '#D3E4FE',
+        'on-surface': '#0B1C30',
+        'surface-variant': '#E0E2EC',
+        'on-surface-variant': '#44474F',
+        'outline': '#747780',
+        'outline-variant': '#C4C6D0',
+        'inverse-surface': '#213145',
+        'inverse-on-surface': '#EAF1FF',
+        'success': '#006D30',
+        'on-success': '#FFFFFF',
+        'success-container': '#C5FFCA',
+        'on-success-container': '#00210A',
+        'warning': '#9B4500',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDBCA',
+        'on-warning-container': '#331200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Open Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Admin Header -->
+    <header class="sticky top-0 z-30 bg-primary text-on-primary px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <span class="w-9 h-9 rounded bg-accent text-on-accent flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">admin_panel_settings</span>
+        </span>
+        <div>
+          <span class="font-headline text-title-md text-on-primary block" data-design-text-token="title-md">Dashboard Admin</span>
+          <span class="font-label text-label-sm text-on-primary-container block" data-design-text-token="label-sm">PMB Politeknik Nusantara</span>
+        </div>
+      </div>
+      <button type="button" aria-label="Menu Admin" class="w-10 h-10 rounded bg-primary-container border border-on-primary-container/25 inline-flex items-center justify-center text-on-primary">
+        <span class="material-symbols-outlined text-[22px]">menu</span>
+      </button>
+    </header>
+
+    <main class="flex-1 px-4 py-6 flex flex-col gap-6">
+      <!-- KPI Grid 2x2 -->
+      <section class="grid grid-cols-2 gap-3">
+        <div class="p-4 rounded-md bg-surface-container-lowest border border-outline-variant flex flex-col gap-1">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Total Peminat</span>
+          <span class="font-headline text-headline-lg-mobile text-primary-container tabular-nums" data-design-text-token="headline-lg-mobile">1.842</span>
+        </div>
+        <div class="p-4 rounded-md bg-surface-container-lowest border border-outline-variant flex flex-col gap-1">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Jalur Aktif</span>
+          <span class="font-headline text-headline-lg-mobile text-primary-container tabular-nums" data-design-text-token="headline-lg-mobile">3 Jalur</span>
+        </div>
+        <div class="p-4 rounded-md bg-surface-container-lowest border border-outline-variant flex flex-col gap-1">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Kuota Tersedia</span>
+          <span class="font-headline text-headline-lg-mobile text-primary-container tabular-nums" data-design-text-token="headline-lg-mobile">1.450</span>
+        </div>
+        <div class="p-4 rounded-md bg-surface-container-lowest border border-outline-variant flex flex-col gap-1">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Belum Dihubungi</span>
+          <span class="font-headline text-headline-lg-mobile text-warning tabular-nums" data-design-text-token="headline-lg-mobile">38</span>
+        </div>
+      </section>
+
+      <!-- Tabel Jalur Seleksi (Scrollable) -->
+      <section class="flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-3">
+          <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Tabel Jalur Seleksi</h2>
+          <button type="button" class="px-3 py-2 rounded bg-accent text-on-accent font-label text-label-sm shrink-0" data-design-text-token="label-sm">+ Jalur</button>
+        </div>
+        <div class="w-full overflow-x-auto rounded-md border border-outline-variant bg-surface-container-lowest">
+          <table class="w-full text-left border-collapse min-w-[460px]">
+            <thead class="bg-surface-container-low border-b border-outline-variant">
+              <tr>
+                <th scope="col" class="px-4 py-3 font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Jalur</th>
+                <th scope="col" class="px-4 py-3 font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Kuota</th>
+                <th scope="col" class="px-4 py-3 font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Status</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant">
+              <tr>
+                <td class="px-4 py-3 font-title text-title-md text-on-surface" data-design-text-token="title-md">SNBP Vokasi</td>
+                <td class="px-4 py-3 font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">320</td>
+                <td class="px-4 py-3"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Dibuka</span></td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-title text-title-md text-on-surface" data-design-text-token="title-md">SNBT UTBK Vokasi</td>
+                <td class="px-4 py-3 font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">540</td>
+                <td class="px-4 py-3"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Dibuka</span></td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-title text-title-md text-on-surface" data-design-text-token="title-md">Seleksi Mandiri Gel. 2</td>
+                <td class="px-4 py-3 font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">290</td>
+                <td class="px-4 py-3"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Segera Dibuka</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Daftar Peminat Terbaru (Kartu) -->
+      <section class="flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-3">
+          <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Peminat Terbaru</h2>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">3 Terbaru</span>
+        </div>
+        <div class="flex flex-col gap-3">
+          <article class="p-4 rounded-md bg-surface-container-lowest border border-outline-variant flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex flex-col gap-0.5">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Nadia Putri Pratama</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">SMKN 1 Kota Nusantara</p>
+              </div>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm whitespace-nowrap shrink-0" data-design-text-token="label-sm">Baru Masuk</span>
+            </div>
+            <div class="pt-3 border-t border-outline-variant flex flex-col gap-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Jalur &amp; Prodi</span>
+                <span class="font-body text-body-md text-on-surface text-right" data-design-text-token="body-md">SNBP Vokasi • D4 Informatika</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Kontak</span>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">0812-3456-7890</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4 rounded-md bg-surface-container-lowest border border-outline-variant flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex flex-col gap-0.5">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Bagas Prasetyo</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">SMA Negeri 4 Bandung</p>
+              </div>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm whitespace-nowrap shrink-0" data-design-text-token="label-sm">Sudah Dihubungi</span>
+            </div>
+            <div class="pt-3 border-t border-outline-variant flex flex-col gap-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Jalur &amp; Prodi</span>
+                <span class="font-body text-body-md text-on-surface text-right" data-design-text-token="body-md">SNBT UTBK • D4 Mekatronika</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Kontak</span>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">0857-9910-2214</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4 rounded-md bg-surface-container-lowest border border-outline-variant flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex flex-col gap-0.5">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Siti Rahmawati</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">MAN 2 Yogyakarta</p>
+              </div>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm whitespace-nowrap shrink-0" data-design-text-token="label-sm">Sudah Dihubungi</span>
+            </div>
+            <div class="pt-3 border-t border-outline-variant flex flex-col gap-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Jalur &amp; Prodi</span>
+                <span class="font-body text-body-md text-on-surface text-right" data-design-text-token="body-md">KIP-Kuliah • D3 Akuntansi</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Kontak</span>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">0813-7745-8821</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+
+</body></html>

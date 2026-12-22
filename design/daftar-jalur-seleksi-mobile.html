@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Jalur Seleksi (Mobile) — Portal PMB Politeknik Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c9cd48ad34068987===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00173B',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0F2C59',
+        'on-primary-container': '#D8E2FF',
+        'secondary': '#3755C3',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#DDE1FF',
+        'on-secondary-container': '#001453',
+        'accent': '#F59E0B',
+        'on-accent': '#0B1C30',
+        'accent-container': '#FFEEDE',
+        'on-accent-container': '#2A1700',
+        'background': '#F8F9FF',
+        'on-background': '#0B1C30',
+        'surface': '#F8F9FF',
+        'surface-dim': '#CBDBF5',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF4FF',
+        'surface-container': '#E5EEFF',
+        'surface-container-high': '#DCE9FF',
+        'surface-container-highest': '#D3E4FE',
+        'on-surface': '#0B1C30',
+        'surface-variant': '#E0E2EC',
+        'on-surface-variant': '#44474F',
+        'outline': '#747780',
+        'outline-variant': '#C4C6D0',
+        'inverse-surface': '#213145',
+        'inverse-on-surface': '#EAF1FF',
+        'success': '#006D30',
+        'on-success': '#FFFFFF',
+        'success-container': '#C5FFCA',
+        'on-success-container': '#00210A',
+        'warning': '#9B4500',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDBCA',
+        'on-warning-container': '#331200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Open Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Header -->
+    <header class="sticky top-0 z-30 bg-primary-container text-on-primary border-b border-primary">
+      <div class="px-4 py-3 flex items-center justify-between gap-3">
+        <a href="#" class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded bg-accent text-on-accent flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]">school</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Politeknik Nusantara</span>
+            <span class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm">Portal PMB 2026</span>
+          </div>
+        </a>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" class="inline-flex items-center justify-center w-10 h-10 rounded border border-on-primary-container text-on-primary">
+          <span class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="bg-surface-container-low border-b border-outline-variant px-4 py-6 flex flex-col gap-3">
+        <h1 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Daftar Jalur Seleksi</h1>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          Pilih jalur penerimaan PMB 2026 sesuai kualifikasi dan jadwal pendaftaran.
+        </p>
+        <div class="flex items-center gap-2 overflow-x-auto pb-1">
+          <button type="button" class="px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary font-label text-label-sm shrink-0" data-design-text-token="label-sm">Semua</button>
+          <button type="button" class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-sm shrink-0" data-design-text-token="label-sm">Dibuka</button>
+          <button type="button" class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-sm shrink-0" data-design-text-token="label-sm">Segera</button>
+          <button type="button" class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-sm shrink-0" data-design-text-token="label-sm">Ditutup</button>
+        </div>
+      </section>
+
+      <section class="px-4 py-6 flex flex-col gap-4">
+        <article class="p-4 rounded-md bg-surface-container-lowest border border-outline-variant flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">
+              <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>Pendaftaran Dibuka
+            </span>
+            <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">320 kursi</span>
+          </div>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">SNBP Vokasi (Prestasi Rapor)</h2>
+          <div class="px-3 py-2 rounded bg-surface-container-low flex items-center justify-between gap-2">
+            <span class="font-label text-label-sm text-on-surface-variant flex items-center gap-1.5" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[16px] text-secondary" aria-hidden="true">event_busy</span>
+              Tanggal Tutup
+            </span>
+            <span class="font-mono text-mono-md text-primary-container font-semibold tabular-nums" data-design-text-token="mono-md">20 Juni 2026</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Periode: 10 Mei – 20 Juni 2026 • Gratis Biaya Daftar</p>
+          <a href="#" class="w-full min-h-[52px] inline-flex items-center justify-center gap-2 px-6 py-4 rounded-md bg-accent text-on-accent font-label text-title-md" data-design-text-token="title-md">
+            Lihat Detail Jalur
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </article>
+
+        <article class="p-4 rounded-md bg-surface-container-lowest border border-outline-variant flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">
+              <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>Pendaftaran Dibuka
+            </span>
+            <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">540 kursi</span>
+          </div>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">SNBT UTBK Vokasi</h2>
+          <div class="px-3 py-2 rounded bg-surface-container-low flex items-center justify-between gap-2">
+            <span class="font-label text-label-sm text-on-surface-variant flex items-center gap-1.5" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[16px] text-secondary" aria-hidden="true">event_busy</span>
+              Tanggal Tutup
+            </span>
+            <span class="font-mono text-mono-md text-primary-container font-semibold tabular-nums" data-design-text-token="mono-md">30 Juni 2026</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Periode: 18 Mei – 30 Juni 2026 • Rp 200.000</p>
+          <a href="#" class="w-full min-h-[52px] inline-flex items-center justify-center gap-2 px-6 py-4 rounded-md bg-accent text-on-accent font-label text-title-md" data-design-text-token="title-md">
+            Lihat Detail Jalur
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </article>
+
+        <article class="p-4 rounded-md bg-surface-container-lowest border border-outline-variant flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">
+              <span class="w-2 h-2 rounded-full bg-warning" aria-hidden="true"></span>Segera Dibuka
+            </span>
+            <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">290 kursi</span>
+          </div>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Seleksi Mandiri Gelombang 2</h2>
+          <div class="px-3 py-2 rounded bg-warning-container/40 flex items-center justify-between gap-2">
+            <span class="font-label text-label-sm text-on-warning-container flex items-center gap-1.5" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[16px] text-warning" aria-hidden="true">event_busy</span>
+              Tanggal Tutup
+            </span>
+            <span class="font-mono text-mono-md text-on-warning-container font-semibold tabular-nums" data-design-text-token="mono-md">25 Juli 2026</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Periode: 01 Juli – 25 Juli 2026 • Rp 300.000</p>
+          <a href="#" class="w-full min-h-[52px] inline-flex items-center justify-center gap-2 px-6 py-4 rounded-md border border-outline text-primary-container font-label text-title-md" data-design-text-token="title-md">
+            Lihat Detail &amp; Jadwal
+          </a>
+        </article>
+
+        <article class="p-4 rounded-md bg-surface-container-lowest border border-outline-variant flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container text-on-error-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">
+              <span class="w-2 h-2 rounded-full bg-error" aria-hidden="true"></span>Pendaftaran Ditutup
+            </span>
+            <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">120 kursi</span>
+          </div>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Penelusuran Minat &amp; Bakat (PMDK)</h2>
+          <div class="px-3 py-2 rounded bg-error-container/50 flex items-center justify-between gap-2">
+            <span class="font-label text-label-sm text-on-error-container flex items-center gap-1.5" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[16px] text-error" aria-hidden="true">event_busy</span>
+              Sudah Tutup
+            </span>
+            <span class="font-mono text-mono-md text-on-error-container font-semibold tabular-nums" data-design-text-token="mono-md">28 Feb 2026</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Periode: 10 Jan – 28 Feb 2026 • Selesai</p>
+          <button type="button" disabled class="w-full min-h-[52px] inline-flex items-center justify-center px-6 py-4 rounded-md bg-surface-variant text-on-surface-variant font-label text-title-md cursor-not-allowed opacity-75" data-design-text-token="title-md">
+            Pendaftaran Ditutup
+          </button>
+        </article>
+      </section>
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-primary text-on-primary px-4 py-8 flex flex-col gap-5">
+      <div class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded bg-accent text-on-accent flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]">school</span>
+        </span>
+        <span class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Politeknik Nusantara</span>
+      </div>
+      <p class="font-body text-body-md text-on-primary-container" data-design-text-token="body-md">
+        Jl. Pendidikan Vokasi No. 88, Kota Nusantara • (021) 5088-2026
+      </p>
+      <div class="pt-4 border-t border-primary-container font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm">
+        © 2026 Politeknik Nusantara. Portal PMB Resmi.
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
