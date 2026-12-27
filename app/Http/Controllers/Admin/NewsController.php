@@ -115,13 +115,13 @@ class NewsController extends Controller
 
     private function storeImage(UploadedFile $file): string
     {
-        return Storage::disk('public')->putFile('news', $file);
+        return Storage::disk(config('filesystems.uploads_disk'))->putFile('news', $file);
     }
 
     private function deleteImage(?string $image): void
     {
         if (filled($image) && ! Str::startsWith($image, ['http://', 'https://', '/', 'images/'])) {
-            Storage::disk('public')->delete($image);
+            Storage::disk(config('filesystems.uploads_disk'))->delete($image);
         }
     }
 }
