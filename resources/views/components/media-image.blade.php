@@ -11,7 +11,7 @@
         } elseif (\Illuminate\Support\Str::startsWith($image, 'images/')) {
             $src = asset($image);
         } else {
-            $src = \Illuminate\Support\Facades\Storage::url($image);
+            $src = \Illuminate\Support\Facades\Storage::disk(config('filesystems.uploads_disk'))->url($image);
         }
     } else {
         $src = asset($fallback);
