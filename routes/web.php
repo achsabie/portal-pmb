@@ -1,7 +1,10 @@
 <?php
 
+use App\Http\Controllers\Admin\AdmissionPathController as AdminAdmissionPathController;
+use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\AdmissionPathController;
 use App\Http\Controllers\AnnouncementController;
+use App\Http\Controllers\AuthController;
 use App\Http\Controllers\FacilityController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\InquiryController;
@@ -24,3 +27,20 @@ Route::get('/pengumuman/{announcement:slug}', [AnnouncementController::class, 's
 
 Route::get('/program-studi', [StudyProgramController::class, 'index'])->name('study-programs.index');
 Route::get('/fasilitas', [FacilityController::class, 'index'])->name('facilities.index');
+
+Route::get('/login', [AuthController::class, 'create'])->name('login');
+Route::post('/login', [AuthController::class, 'store'])->name('login.store');
+
+Route::middleware('auth')->group(function () {
+    Route::post('/logout', [AuthController::class, 'destroy'])->name('logout');
+    Route::get('/admin', [DashboardController::class, 'index'])->name('admin.dashboard');
+
+    Route::middleware('role:admin')
+        ->prefix('admin')
+        ->name('admin.')
+        ->group(function () {
+            Route::resource('admission-paths', AdminAdmissionPathController::class)
+                ->except(['show'])
+                ->parameters(['admission-paths' => 'admissionPath']);
+        });
+});

@@ -21,6 +21,11 @@ class User extends Authenticatable
 
     public const ROLE_EDITOR = 'editor';
 
+    public function isAdmin(): bool
+    {
+        return $this->role === self::ROLE_ADMIN;
+    }
+
     /**
      * Get the attributes that should be cast.
      *
