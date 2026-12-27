@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\Facility;
+use Illuminate\Contracts\View\View;
+
+class FacilityController extends Controller
+{
+    public function index(): View
+    {
+        $facilities = Facility::query()->orderBy('name')->get();
+
+        return view('facilities.index', [
+            'facilities' => $facilities,
+        ]);
+    }
+}
