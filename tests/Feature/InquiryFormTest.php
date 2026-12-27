@@ -91,6 +91,19 @@ class InquiryFormTest extends TestCase
         $this->assertDatabaseCount('inquiries', 0);
     }
 
+    public function test_inquiry_for_closed_admission_path_is_rejected(): void
+    {
+        $program = StudyProgram::factory()->create();
+        $closed = AdmissionPath::factory()->closed()->create();
+
+        $this->from(route('inquiries.create'))
+            ->post(route('inquiries.store'), $this->payload($closed, $program))
+            ->assertRedirect(route('inquiries.create'))
+            ->assertSessionHasErrors('admission_path_id');
+
+        $this->assertDatabaseCount('inquiries', 0);
+    }
+
     public function test_only_open_admission_paths_are_accepted(): void
     {
         $program = StudyProgram::factory()->create();
