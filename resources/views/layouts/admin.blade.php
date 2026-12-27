@@ -30,6 +30,24 @@
                 'route' => 'admin.dashboard',
                 'active' => request()->routeIs('admin.dashboard'),
             ],
+            [
+                'label' => 'Berita',
+                'icon' => 'newspaper',
+                'route' => 'admin.news.index',
+                'active' => request()->routeIs('admin.news.*'),
+            ],
+            [
+                'label' => 'Pengumuman',
+                'icon' => 'campaign',
+                'route' => 'admin.announcements.index',
+                'active' => request()->routeIs('admin.announcements.*'),
+            ],
+            [
+                'label' => 'Fasilitas',
+                'icon' => 'apartment',
+                'route' => 'admin.facilities.index',
+                'active' => request()->routeIs('admin.facilities.*'),
+            ],
         ];
 
         if ($user->isAdmin()) {
@@ -41,10 +59,31 @@
             ];
 
             $navItems[] = [
+                'label' => 'Program Studi',
+                'icon' => 'school',
+                'route' => 'admin.study-programs.index',
+                'active' => request()->routeIs('admin.study-programs.*'),
+            ];
+
+            $navItems[] = [
+                'label' => 'Profil Kampus',
+                'icon' => 'edit_note',
+                'route' => 'admin.site-settings.edit',
+                'active' => request()->routeIs('admin.site-settings.*'),
+            ];
+
+            $navItems[] = [
                 'label' => 'Kelola Peminat',
                 'icon' => 'group',
                 'route' => 'admin.inquiries.index',
                 'active' => request()->routeIs('admin.inquiries.*'),
+            ];
+
+            $navItems[] = [
+                'label' => 'Pengguna',
+                'icon' => 'manage_accounts',
+                'route' => 'admin.users.index',
+                'active' => request()->routeIs('admin.users.*'),
             ];
         }
 
