@@ -6,6 +6,7 @@
     @php
         $inputClass = 'w-full px-3.5 py-2.5 rounded border border-outline bg-surface-container-lowest text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-primary-container focus:outline-none focus:ring-2 focus:ring-secondary-container';
         $labelClass = 'font-label text-label-lg text-on-surface';
+        $errorClass = 'font-body text-label-sm text-error';
         $selectedPath = old('admission_path_id', $selectedPathId);
         $selectedProgram = old('study_program_id');
     @endphp
@@ -36,16 +37,40 @@
             </div>
 
             <div class="lg:col-span-8 p-5 sm:p-8 rounded-md bg-surface-container-lowest border border-outline-variant">
-                <form x-data @submit.prevent class="flex flex-col gap-5 sm:gap-6">
+                @if (session('success'))
+                    <div role="status" class="mb-5 sm:mb-6 p-4 rounded border border-success-container bg-success-container text-on-success-container font-body text-body-md">
+                        {{ session('success') }}
+                    </div>
+                @endif
+
+                @if ($errors->any())
+                    <div role="alert" class="mb-5 sm:mb-6 p-4 rounded border border-error-container bg-error-container text-on-error-container flex flex-col gap-1.5">
+                        <p class="font-label text-label-lg">Periksa kembali isian formulir:</p>
+                        <ul class="list-disc pl-5 font-body text-body-md flex flex-col gap-0.5">
+                            @foreach ($errors->all() as $error)
+                                <li>{{ $error }}</li>
+                            @endforeach
+                        </ul>
+                    </div>
+                @endif
+
+                <form method="POST" action="{{ route('inquiries.store') }}" class="flex flex-col gap-5 sm:gap-6">
+                    @csrf
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
                         <label class="flex flex-col gap-1.5">
                             <span class="{{ $labelClass }}">Nama Lengkap</span>
                             <input type="text" name="name" value="{{ old('name') }}" placeholder="Contoh: Nadia Putri Pratama" autocomplete="name" required class="{{ $inputClass }}">
+                            @error('name')
+                                <span class="{{ $errorClass }}">{{ $message }}</span>
+                            @enderror
                         </label>
 
                         <label class="flex flex-col gap-1.5">
                             <span class="{{ $labelClass }}">Asal Sekolah (SMA/SMK/MA)</span>
                             <input type="text" name="school" value="{{ old('school') }}" placeholder="Contoh: SMKN 1 Kota Nusantara" autocomplete="organization" required class="{{ $inputClass }}">
+                            @error('school')
+                                <span class="{{ $errorClass }}">{{ $message }}</span>
+                            @enderror
                         </label>
                     </div>
 
@@ -56,6 +81,9 @@
                                 <span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">mail</span>
                                 <input type="email" name="email" value="{{ old('email') }}" placeholder="nadia@email.com" inputmode="email" autocomplete="email" required class="{{ $inputClass }} pl-10">
                             </span>
+                            @error('email')
+                                <span class="{{ $errorClass }}">{{ $message }}</span>
+                            @enderror
                         </label>
 
                         <label class="flex flex-col gap-1.5">
@@ -64,6 +92,9 @@
                                 <span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">call</span>
                                 <input type="tel" name="phone" value="{{ old('phone') }}" placeholder="0812-3456-7890" inputmode="tel" autocomplete="tel" required class="{{ $inputClass }} pl-10">
                             </span>
+                            @error('phone')
+                                <span class="{{ $errorClass }}">{{ $message }}</span>
+                            @enderror
                         </label>
                     </div>
 
@@ -81,6 +112,9 @@
                             @if ($openPaths->isEmpty())
                                 <span class="font-body text-body-md text-on-surface-variant">Saat ini belum ada jalur seleksi yang berstatus dibuka.</span>
                             @endif
+                            @error('admission_path_id')
+                                <span class="{{ $errorClass }}">{{ $message }}</span>
+                            @enderror
                         </label>
 
                         <label class="flex flex-col gap-1.5">
@@ -93,18 +127,29 @@
                                     <option value="" disabled>Belum ada program studi</option>
                                 @endforelse
                             </select>
+                            @error('study_program_id')
+                                <span class="{{ $errorClass }}">{{ $message }}</span>
+                            @enderror
                         </label>
                     </div>
 
                     <label class="flex flex-col gap-1.5">
                         <span class="{{ $labelClass }}">Pertanyaan atau Catatan (Opsional)</span>
                         <textarea name="message" rows="3" placeholder="Tuliskan pertanyaan seputar beasiswa, asrama, atau syarat berkas..." class="{{ $inputClass }}">{{ old('message') }}</textarea>
+                        @error('message')
+                            <span class="{{ $errorClass }}">{{ $message }}</span>
+                        @enderror
                     </label>
 
                     <label class="flex items-start gap-2.5">
-                        <input type="checkbox" name="consent" value="1" required class="mt-0.5 w-4 h-4 rounded border-outline accent-primary-container">
-                        <span class="font-body text-body-md text-on-surface-variant">
-                            Saya menyetujui penggunaan data saya oleh tim admisi Politeknik Nusantara untuk keperluan informasi Penerimaan Mahasiswa Baru.
+                        <input type="checkbox" name="consent" value="1" @checked(old('consent')) required class="mt-0.5 w-4 h-4 rounded border-outline accent-primary-container">
+                        <span class="flex flex-col gap-0.5">
+                            <span class="font-body text-body-md text-on-surface-variant">
+                                Saya menyetujui penggunaan data saya oleh tim admisi Politeknik Nusantara untuk keperluan informasi Penerimaan Mahasiswa Baru.
+                            </span>
+                            @error('consent')
+                                <span class="{{ $errorClass }}">{{ $message }}</span>
+                            @enderror
                         </span>
                     </label>
 

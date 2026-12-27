@@ -39,6 +39,13 @@
                 'route' => 'admin.admission-paths.index',
                 'active' => request()->routeIs('admin.admission-paths.*'),
             ];
+
+            $navItems[] = [
+                'label' => 'Kelola Peminat',
+                'icon' => 'group',
+                'route' => 'admin.inquiries.index',
+                'active' => request()->routeIs('admin.inquiries.*'),
+            ];
         }
 
         $navItems[] = [

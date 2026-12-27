@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Admin\AdmissionPathController as AdminAdmissionPathController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\InquiryController as AdminInquiryController;
 use App\Http\Controllers\AdmissionPathController;
 use App\Http\Controllers\AnnouncementController;
 use App\Http\Controllers\AuthController;
@@ -18,6 +19,9 @@ Route::get('/jalur-seleksi', [AdmissionPathController::class, 'index'])->name('a
 Route::get('/jalur-seleksi/{admissionPath:slug}', [AdmissionPathController::class, 'show'])->name('admission-paths.show');
 
 Route::get('/form-minat', [InquiryController::class, 'create'])->name('inquiries.create');
+Route::post('/form-minat', [InquiryController::class, 'store'])
+    ->middleware('throttle:5,1')
+    ->name('inquiries.store');
 
 Route::get('/berita', [NewsController::class, 'index'])->name('news.index');
 Route::get('/berita/{news:slug}', [NewsController::class, 'show'])->name('news.show');
@@ -42,5 +46,9 @@ Route::middleware('auth')->group(function () {
             Route::resource('admission-paths', AdminAdmissionPathController::class)
                 ->except(['show'])
                 ->parameters(['admission-paths' => 'admissionPath']);
+
+            Route::resource('inquiries', AdminInquiryController::class)
+                ->only(['index', 'show', 'update', 'destroy'])
+                ->parameters(['inquiries' => 'inquiry']);
         });
 });

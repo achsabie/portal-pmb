@@ -29,6 +29,12 @@ class Inquiry extends Model
 
     public const STATUS_DONE = 'selesai';
 
+    public const STATUSES = [
+        self::STATUS_NEW,
+        self::STATUS_CONTACTED,
+        self::STATUS_DONE,
+    ];
+
     public function admissionPath(): BelongsTo
     {
         return $this->belongsTo(AdmissionPath::class);

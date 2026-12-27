@@ -12,10 +12,29 @@
             'class' => 'bg-warning-container text-on-warning-container',
             'dot' => 'bg-warning',
         ],
+        \App\Models\Inquiry::STATUS_NEW => [
+            'class' => 'bg-warning-container text-on-warning-container',
+            'dot' => 'bg-warning',
+        ],
+        \App\Models\Inquiry::STATUS_CONTACTED => [
+            'class' => 'bg-secondary-container text-on-secondary-container',
+            'dot' => 'bg-secondary',
+        ],
+        \App\Models\Inquiry::STATUS_DONE => [
+            'class' => 'bg-success-container text-on-success-container',
+            'dot' => 'bg-success',
+        ],
         default => [
             'class' => 'bg-error-container text-on-error-container',
             'dot' => 'bg-error',
         ],
+    };
+
+    $label = match ($status) {
+        \App\Models\Inquiry::STATUS_NEW => 'Baru',
+        \App\Models\Inquiry::STATUS_CONTACTED => 'Dihubungi',
+        \App\Models\Inquiry::STATUS_DONE => 'Selesai',
+        default => $status,
     };
 @endphp
 
@@ -26,5 +45,5 @@
     role="status"
 >
     <span class="w-2 h-2 rounded-full {{ $variants['dot'] }}" aria-hidden="true"></span>
-    <span>{{ $status }}</span>
+    <span>{{ $label }}</span>
 </span>
